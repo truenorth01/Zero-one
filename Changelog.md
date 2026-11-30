@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 0.4.15 — 30 November 2026
+- Sources: ref 98 (Hahn, Stein, BrainGate Consortium, Donoghue, Simeral, Hochberg, Willett, performance of intracortical microelectrode arrays in people with implanted BCIs over a 20-year period, *Nature Medicine*, 26 Nov 2026), under a new literature-scan heading for 24–30 November 2026
+- Evidence: new Brain–computer interfaces block on twenty-year BrainGate Utah-array performance: 11 of 14 assessable arrays kept a median decoding signal-to-noise ratio above 1 throughout participation, with wide variation between arrays; labelled **C** for multi-year recording and decoding signal in most arrays and **N** for consistent high performance and for newer wireless systems; retrospective, offline metric, safety not assessed ([98](Sources.md#ref-98))
+- README: BCI (Gate 1) evidence summary adds one clause summarizing the new Evidence block ([98](Sources.md#ref-98)); homepage version line updated to 0.4.15
+- CITATION.cff: version 0.4.15, date 2026-11-30
+- Open-problems / Roadmap: untouched
+
 ## Version 0.4.14 — 23 November 2026
 - Sources: the status vocabulary now includes `report` for independent evaluator reports; ref 97 (Kinniment, Shetty, Goodrich, et al., METR Q4 2026 capability update: measured time-horizon doubling and contest placements, metr.org, 20 Nov 2026), under a new literature-scan heading for 20–23 November 2026
 - Evidence: new Automated AI R&D block on METR's finding that the 50% time horizon on the combined TH1.1 and TH2 suites doubled roughly every 3.6 months, with high but not top contest placements and weaker judgment without clear feedback; labelled **C** for the measurements and **S** for drastic acceleration; it is an independent evaluator report and is not peer-reviewed ([97](Sources.md#ref-97))
