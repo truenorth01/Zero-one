@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 0.4.16 — 1 December 2026 (monthly review)
+- Monthly review: README, Evidence, Open-problems, Sources, Roadmap, and Changelog read end to end; fixed objective, refusals, and non-negotiable constraints unchanged
+- README: corrigibility glance gains an Evidence-carried summary of November's Gate 3 blocks, labelled **C** only under induced, constructed, or controlled conditions ([89](Sources.md#ref-89)–[91](Sources.md#ref-91), [93](Sources.md#ref-93)–[96](Sources.md#ref-96)); automated R&D glance gains one sentence on [92](Sources.md#ref-92) and [97](Sources.md#ref-97); dated status note replaced; version line 0.4.16
+- Roadmap: Evidence-at-a-glance Gate 3 and automated R&D lines given the same sentences so they match the README; BCI line gains the BrainGate array-longevity clause already on the README ([98](Sources.md#ref-98))
+- CITATION.cff: version 0.4.16, date 2026-12-01
+- Evidence / Sources / Open-problems: untouched; no new references, no gate status changed
+
 ## Version 0.4.15 — 30 November 2026
 - Sources: ref 98 (Hahn, Stein, BrainGate Consortium, Donoghue, Simeral, Hochberg, Willett, performance of intracortical microelectrode arrays in people with implanted BCIs over a 20-year period, *Nature Medicine*, 26 Nov 2026), under a new literature-scan heading for 24–30 November 2026
 - Evidence: new Brain–computer interfaces block on twenty-year BrainGate Utah-array performance: 11 of 14 assessable arrays kept a median decoding signal-to-noise ratio above 1 throughout participation, with wide variation between arrays; labelled **C** for multi-year recording and decoding signal in most arrays and **N** for consistent high performance and for newer wireless systems; retrospective, offline metric, safety not assessed ([98](Sources.md#ref-98))
