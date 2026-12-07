@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 0.4.18 — 7 December 2026
+- Evidence: section renamed from "AI results on open mathematical problems" to "AI results on open problems", with a short scope note: it covers AI-generated, independently checked results on previously unsolved problems in any field, and the first entries are mathematical because mathematics is currently where such results are most directly checkable; no claims, labels, or references changed
+- Sources: 7 December 2026 scan heading renamed to match
+- README: version line 0.4.18; CITATION.cff: version 0.4.18
+
 ## Version 0.4.17 — 7 December 2026
 - Sources: the status vocabulary now includes `formal-verification` for machine-checked proof certifications; refs 99 (Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang, Wood, human-verified version of the OpenAI-generated disproof of Erdős's unit-distance conjecture, arXiv:2605.20695, with OpenAI, Sawin, and Aletheia companions), 100 (Lean FRO and Mathlib Initiative certification of Alpöge's Lean proof of the Riemann Hypothesis, 21 Nov 2026, with Alpöge, Sutherland, Clay, and Green companions), and 101 (Ramos, Hulak, de Queiroz, Archive of Formal Proofs verification of Alpöge's Jacobian Conjecture counterexample, with the announcement as companion), under a new literature-scan heading for 7 December 2026; primary sources opened before ingest
 - Evidence: new section, AI results on open mathematical problems, with three blocks: the unit-distance disproof (**C**), the Riemann Hypothesis Lean proof (**C** for formal certification, **S** for settled mathematics; no human-readable proof, Clay still lists the problem as Active), and the Jacobian counterexample (**C**; dimension two open); each block records human guidance, that Lean checks only the formal statement and not its match to the problem or its novelty, and the Aletheia known-literature caveat; gate context is automated AI R&D alongside [92](Sources.md#ref-92) and [97](Sources.md#ref-97), not self-improvement ([99](Sources.md#ref-99)–[101](Sources.md#ref-101))
