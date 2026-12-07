@@ -168,9 +168,9 @@ Roadmap gates remain *design requirements*, not demonstrated milestones. Company
 
 ---
 
-## AI results on open problems
+## AI discoveries
 
-This section records AI-generated results on problems that people had tried and failed to solve, in any field: mathematics, science, engineering, or elsewhere. Entries need an independent check (formal verification, expert confirmation, peer review, or replication) and a statement of how much of the work was done by the AI and how much by people. The first entries are all mathematical because mathematics is where such results can currently be checked most directly; that reflects checkability, not a limit on scope.
+This section records discoveries and breakthroughs made by AI systems that advance understanding of reality, in any field: mathematics, the sciences, engineering, medicine, or elsewhere. That includes solving problems people had tried and failed to solve, finding something new about the world, and producing methods or designs that go beyond the best known human work. Entries need an independent check (formal verification, expert confirmation, peer review, or replication) and a statement of how much of the work was done by the AI and how much by people. The first entries are all mathematical because mathematics is where such results can currently be checked most directly; that reflects checkability, not a limit on scope.
 
 ### An AI model produced an expert-checked disproof of Erdős's unit-distance conjecture
 

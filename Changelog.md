@@ -1,7 +1,7 @@
 # Changelog
 
 ## Version 0.4.18 — 7 December 2026
-- Evidence: section renamed from "AI results on open mathematical problems" to "AI results on open problems", with a short scope note: it covers AI-generated, independently checked results on previously unsolved problems in any field, and the first entries are mathematical because mathematics is currently where such results are most directly checkable; no claims, labels, or references changed
+- Evidence: section renamed from "AI results on open mathematical problems" to "AI discoveries", with a short scope note: it covers independently checked discoveries and breakthroughs by AI systems that advance understanding of reality, in any field, including previously unsolved problems; the first entries are mathematical because mathematics is currently where such results are most directly checkable; no claims, labels, or references changed
 - Sources: 7 December 2026 scan heading renamed to match
 - README: version line 0.4.18; CITATION.cff: version 0.4.18
 
