@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 0.4.17 — 7 December 2026
+- Sources: the status vocabulary now includes `formal-verification` for machine-checked proof certifications; refs 99 (Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang, Wood, human-verified version of the OpenAI-generated disproof of Erdős's unit-distance conjecture, arXiv:2605.20695, with OpenAI, Sawin, and Aletheia companions), 100 (Lean FRO and Mathlib Initiative certification of Alpöge's Lean proof of the Riemann Hypothesis, 21 Nov 2026, with Alpöge, Sutherland, Clay, and Green companions), and 101 (Ramos, Hulak, de Queiroz, Archive of Formal Proofs verification of Alpöge's Jacobian Conjecture counterexample, with the announcement as companion), under a new literature-scan heading for 7 December 2026; primary sources opened before ingest
+- Evidence: new section, AI results on open mathematical problems, with three blocks: the unit-distance disproof (**C**), the Riemann Hypothesis Lean proof (**C** for formal certification, **S** for settled mathematics; no human-readable proof, Clay still lists the problem as Active), and the Jacobian counterexample (**C**; dimension two open); each block records human guidance, that Lean checks only the formal statement and not its match to the problem or its novelty, and the Aletheia known-literature caveat; gate context is automated AI R&D alongside [92](Sources.md#ref-92) and [97](Sources.md#ref-97), not self-improvement ([99](Sources.md#ref-99)–[101](Sources.md#ref-101))
+- README / Roadmap: automated R&D glance gains one sentence on these results ([99](Sources.md#ref-99)–[101](Sources.md#ref-101)); homepage version line updated to 0.4.17
+- CITATION.cff: version 0.4.17, date 2026-12-07
+- Open-problems: untouched; no gate status changed
+
 ## Version 0.4.16 — 1 December 2026 (monthly review)
 - Monthly review: README, Evidence, Open-problems, Sources, Roadmap, and Changelog read end to end; fixed objective, refusals, and non-negotiable constraints unchanged
 - README: corrigibility glance gains an Evidence-carried summary of November's Gate 3 blocks, labelled **C** only under induced, constructed, or controlled conditions ([89](Sources.md#ref-89)–[91](Sources.md#ref-91), [93](Sources.md#ref-93)–[96](Sources.md#ref-96)); automated R&D glance gains one sentence on [92](Sources.md#ref-92) and [97](Sources.md#ref-97); dated status note replaced; version line 0.4.16
