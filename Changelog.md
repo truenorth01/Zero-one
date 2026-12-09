@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 0.4.19 — 9 December 2026
+- Sources: ref 102 (OpenAI, "The matrix multiplication exponent is nine fourths", OpenAI Math Release preprint written by an unnamed internal OpenAI model, 24 Nov 2026, with OpenAI's October upper-bound preprint, the openai/math notes, the Shpilka, Amanov–van den Berg–Zuiddam, and Doğan–Lysikov–Sakabe–Walter re-proofs of the upper bound, the carlostoledo.co and Go Check Yourself audits, and New Scientist as companions), under a new literature-scan heading for 9 December 2026; primary sources opened before ingest
+- Evidence: AI discoveries gains a block on the claimed exact matrix multiplication exponent: **C** for the Lean proof, rechecked by two outside audits, that the square exponent is 9/4 for division-free programs over every field; **S** for ω = 9/4 settled in the paper's full scope as human-checked mathematics; **S** for the superlinear Boolean-circuit lower bound for element distinctness that Zamir and Williams found in it, until a named expert review is published; the block records that the model produced the work and people checked it afterward, the README's raw-research-data caveat, an open conflicting construction, and that it says nothing about bit-level (Word RAM) algorithms, P versus NP, or AI self-improvement ([102](Sources.md#ref-102))
+- README: version line 0.4.19; CITATION.cff: version 0.4.19, date 2026-12-09
+- Open-problems / Roadmap: untouched; no gate status changed
+
 ## Version 0.4.18 — 7 December 2026
 - Evidence: section renamed from "AI results on open mathematical problems" to "AI discoveries", with a short scope note: it covers independently checked discoveries and breakthroughs by AI systems that advance understanding of reality, in any field, including previously unsolved problems; the first entries are mathematical because mathematics is currently where such results are most directly checkable; no claims, labels, or references changed
 - Sources: 7 December 2026 scan heading renamed to match
